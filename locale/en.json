@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Window topmost",
+    "description": "Adds an Always on top: On/Off button under the composer. A small local service at 127.0.0.1:38471 pins every DeepSeek Harness window above other windows.",
+    "detail": "docs/DETAIL.md"
+  }
+}
